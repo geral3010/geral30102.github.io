@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<div id="NOMBRE">
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamiento Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(#ffe6f0, #e3f2ff);
+			
+        }
+        h1 {
+            text-align: center;
+            color: #2a2a2a;
+        }
+        .layout {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            justify-content: center;
+        }
+        .col-izq {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 250px;
+        }
+        .cuadro {
+            padding: 20px;
+            background: #ffffffcc;
+            border-left: 10px solid #ff6fa8;
+            border-radius: 10px;
+            text-align: left;
+            cursor: pointer;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            transition: .3s;
+        }
+        .cuadro:hover {
+            background: #ffdbe8;
+        }
+        .col-der {
+            padding: 30px;
+            background: #ffffffcc;
+            border-left: 10px solid #6fa8ff;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            width: 600px;
+            min-height: 400px;
+        }
+}
+    #nombre {
+    background-color: #A290FD;
+    position: relative;
+    height: 10%;
+    width: 100%;
+}
+    </style>
+  </head>
+  <body>
+    <h1>Posicionamiento Web</h1>
+    
+  <div class="layout">
+      <div class="col-izq">
+        <div class="cuadro" onclick="mostrarInfo('seo')">SEO</div>
+        <div class="cuadro" onclick="mostrarInfo('sem')">SEM</div>
+        <div class="cuadro" onclick="mostrarInfo('visibilidad')">Visibilidad en resultados</div>
+      </div>
+      
+      <div id="info" class="col-der"><img src="../Downloads/Claves-para-obtener-un-buen-posicionamiento-SEO-de-los-contenidos.png" width="600" height="380" alt=""/> </div>
+  </div>
+<div id="nombre">Geraldine Pascualli Guzman</div>
+  <script>
+        function mostrarInfo(tipo) {
+            let contenido = '';
+
+            if (tipo === 'seo') {
+                contenido = `<h2>SEO</h2>
+                <p>SEO, o Search Engine Optimization (Optimización para Motores de Búsqueda), es el conjunto de técnicas para mejorar la visibilidad y el posicionamiento de un sitio web en los resultados orgánicos (no pagados) de los motores de búsqueda como Google. Su objetivo principal es aumentar el tráfico cualificado y la autoridad del sitio web a través de la optimización del contenido, la estructura técnica y las estrategias externas.</p>`;
+            }
+            if (tipo === 'sem') {
+                contenido = `<h2>SEM</h2>
+                <p>SEM, o Search Engine Marketing, es una estrategia de marketing digital que consiste en aumentar la visibilidad de un sitio web en los motores de búsqueda mediante publicidad de pago. A diferencia del SEO (posicionamiento orgánico), el SEM se centra en anuncios patrocinados, generalmente con un modelo de pago por clic (PPC), para obtener resultados rápidos y una mejor posición en los resultados de búsqueda. </p>`;
+            }
+            if (tipo === 'visibilidad') {
+                contenido = `<h2>Visibilidad en Resultados</h2>
+                <p>La visibilidad en los resultados de búsqueda (SEO) se refiere a la capacidad de un sitio web para ser descubierto y aparecer en las páginas de resultados de los motores de búsqueda (SERP) para consultas relevantes. Es una medida de cuán prominentemente aparece un sitio web, lo que influye directamente en la cantidad de tráfico orgánico que recibe, ya que las posiciones más altas suelen atraer más clics. Se estima y evalúa en función de la clasificación del sitio para diversas palabras clave. </p>`;
+            }
+
+            document.getElementById('info').innerHTML = contenido;
+        }
+    </script>
+  </body>
+  </html>
+</div>
